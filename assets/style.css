@@ -9,6 +9,7 @@
   --accent: #3b5998;
   --accent-light: #4a6baf;
   --accent-muted: #6b7f99;
+  --award: #8b3a9e;
   --highlight: #a3b0c0;
   --border: #d8dce4;
   --card-bg: #ffffff;
@@ -417,9 +418,10 @@ section { margin-bottom: 52px; }
 
 .hero-paper-line {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 12px;
+  gap: 2px 12px;
 }
 
 .hero-paper-authors {
@@ -434,9 +436,15 @@ section { margin-bottom: 52px; }
   font-weight: 600;
   letter-spacing: .03em;
   text-transform: uppercase;
-  opacity: .74;
+  color: rgba(255,255,255,.74);
   white-space: nowrap;
   text-align: right;
+  margin-left: auto;
+}
+
+.hero-paper-meta .venue-award {
+  color: #5c3a9e;
+  font-weight: 700;
 }
 
 .hero-paper-continuation {
@@ -867,6 +875,11 @@ section { margin-bottom: 52px; }
   background: rgba(234, 240, 248, .92);
   border-color: rgba(93, 116, 152, .16);
   color: color-mix(in srgb, var(--accent) 90%, var(--text) 10%);
+}
+
+.paper-card .pub-venue .venue-award {
+  margin-left: .4em;
+  color: var(--award);
 }
 
 .paper-card-note {

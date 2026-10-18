@@ -5,5 +5,6 @@
   "neurips": "Annual Conference on Neural Information Processing Systems",
   "iccv": "Proceedings of the IEEE/CVF International Conference on Computer Vision",
   "tmlr": "Transactions on Machine Learning Research",
-  "arxiv_preprint": "arXiv preprint"
+  "arxiv_preprint": "arXiv preprint",
+  "corl": "Conference on Robot Learning"
 }
