@@ -137,61 +137,6 @@ h1, h2, h3 { font-family: 'Playfair Display', Georgia, serif; font-weight: 700; 
   width: 100%;
 }
 
-.profile-bio--secondary {
-  color: var(--text-secondary);
-  font-size: .85rem;
-  max-width: none;
-  width: 100%;
-  margin-top: -2px;
-  line-height: 1.68;
-}
-
-.profile-bio--secondary em {
-  font-style: italic;
-}
-
-.profile-links {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 8px;
-  margin-top: 2px;
-}
-
-.profile-links a,
-.profile-link-placeholder {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 6px 14px;
-  background: var(--card-bg);
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  font-size: .78rem;
-  font-weight: 600;
-  color: var(--text);
-  box-shadow: 0 1px 2px rgba(0,0,0,.04);
-  transition: all .2s;
-}
-
-.profile-links a:hover {
-  border-color: var(--accent);
-  color: var(--accent);
-  box-shadow: 0 2px 8px rgba(59,89,152,.12);
-}
-
-.profile-links a svg,
-.profile-link-placeholder svg {
-  width: 14px; height: 14px;
-  fill: currentColor; opacity: .6;
-}
-
-.profile-link-placeholder {
-  color: var(--text-secondary);
-  background: color-mix(in srgb, var(--card-bg) 92%, var(--surface));
-  cursor: default;
-  opacity: .72;
-}
-
 @media (min-width: 701px) {
   .profile-bio,
   .work-desc,
@@ -1173,7 +1118,6 @@ section { margin-bottom: 52px; }
     align-self: auto;
   }
   .profile-rule { margin-left: auto; margin-right: auto; }
-  .profile-links { justify-content: center; }
 
   .section-head {
     align-items: flex-end;
