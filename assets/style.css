@@ -1023,7 +1023,7 @@ section { margin-bottom: 52px; }
   max-width: none;
 }
 
-/* ===== Honors & Service ===== */
+/* ===== Services ===== */
 .closing-stack {
   display: grid;
   gap: 18px;
@@ -1038,41 +1038,11 @@ section { margin-bottom: 52px; }
   border-left: 1px solid rgba(107, 127, 153, .18);
 }
 
-.closing-compare {
-  display: grid;
-  gap: 10px;
-}
-
-.closing-option {
-  display: grid;
-  gap: 3px;
-}
-
-.closing-option--single .closing-body {
-  max-width: none;
-  font-size: .84rem;
-  line-height: 1.55;
-  white-space: nowrap;
-}
-
-.closing-option-label {
-  font-size: .64rem;
-  font-weight: 700;
-  letter-spacing: .1em;
-  text-transform: uppercase;
-  color: rgba(107, 127, 153, .72);
-}
-
 .closing-heading {
   font-size: .72rem;
   font-weight: 700;
   letter-spacing: .12em;
   text-transform: uppercase;
-  color: var(--accent-muted);
-}
-
-.closing-affiliation {
-  font-weight: 700;
   color: var(--accent-muted);
 }
 
@@ -1202,11 +1172,6 @@ section { margin-bottom: 52px; }
   }
   .closing-body {
     font-size: .88rem;
-  }
-  .closing-option--single .closing-body {
-    font-size: .88rem;
-    line-height: 1.7;
-    white-space: normal;
   }
 }
 
